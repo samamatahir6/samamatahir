@@ -318,7 +318,7 @@ A Portugal photo gallery was discussed but intentionally not built yet: it doesn
 - **Images**: one real photo, descriptive filename (`samama-tahir-web-developer-porto.jpg`), explicit `width`/`height` to avoid layout shift, meaningful `alt` text (not keyword-stuffed, translated on PT pages).
 - **`robots.txt` + `sitemap.xml`** (with `lastmod` and hreflang alternates) pointing at `https://samamatahir.com/`, listing all eighteen pages (nine EN + nine PT).
 - **Custom 404 page** wired up via `.htaccess` (`ErrorDocument 404 /404.html`), plus `Options -Indexes` and a commented pattern ready for future 301 redirects.
-- **Internal linking**: Home links to the Digital Growth service page from three separate places with descriptive anchor text, no "click here". Every page links to `/contact/` for the primary conversion action, and the footer shows real email/phone directly on every page. Work links back to the home reviews section.
+- **Internal linking**: Home links to the Digital Growth service page from three separate places with descriptive anchor text, no "click here". Every page links to `/contact/` for the primary conversion action, and the footer shows the real email address directly on every page. Work links back to the home reviews section.
 - **No keyword stuffing, no repeated "Porto" for its own sake.** Location appears where it's genuinely relevant.
 
 ## What still needs manual setup after deployment
