@@ -6,7 +6,14 @@
     <atom:link href="https://samamatahir.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides on web development, SEO, ecommerce and analytics.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 04 Oct 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Anything is shutting down: lessons for vibe coders</title>
+      <link>https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/</link>
+      <guid isPermaLink="true">https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Anything, the AI app builder, is closing. Here are the dates, what to do if your app lives there, and how to build with vibe coding without losing your product.</description>
+    </item>
     <item>
       <title>How much does a Shopify expert cost?</title>
       <link>https://samamatahir.com/blog/how-much-does-a-shopify-expert-cost/</link>

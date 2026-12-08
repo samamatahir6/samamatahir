@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Consent Mode v2: analytics stays off until the visitor accepts in the
+     cookie banner (main.js). A saved choice is applied before the tag loads.
+     gtag.js itself is only fetched after the first scroll, tap or key press,
+     or when the visitor accepts, so it never competes with the first paint. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  var stConsent = null;
+  try { stConsent = localStorage.getItem('st-consent'); } catch (e) {}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: stConsent === 'granted' ? 'granted' : 'denied'
+  });
+  gtag('js', new Date());
+  gtag('config', 'G-YJFSYZGMZ0');
+  (function () {
+    var loaded = false;
+    var events = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    window.stLoadGtag = function () {
+      if (loaded) return;
+      loaded = true;
+      events.forEach(function (e) { removeEventListener(e, window.stLoadGtag, true); });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-YJFSYZGMZ0';
+      document.head.appendChild(s);
+    };
+    events.forEach(function (e) { addEventListener(e, window.stLoadGtag, { capture: true, passive: true }); });
+  })();
+</script>
+<meta name="google-site-verification" content="oLhvVviP_3qNn2b8NzwVnnxUHcvkgvL6s7S6BkeYgJ4" />
+<title>Anything Is Shutting Down: What It Means for Vibe Coded Apps</title>
+<meta name="description" content="Anything, the AI app builder, is closing. Here are the dates, what to do if your app lives there, and how to build with vibe coding without losing your product." />
+<link rel="canonical" href="https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/" />
+<link rel="alternate" hreflang="en" href="https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/" />
+<link rel="alternate" hreflang="pt-PT" href="https://samamatahir.com/pt/blog/anything-encerra-licoes-vibe-coding/" />
+<link rel="alternate" hreflang="x-default" href="https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/" />
+<link rel="alternate" type="application/rss+xml" title="Samama Tahir blog" href="https://samamatahir.com/blog/feed.xml" />
+<link rel="icon" type="image/svg+xml" href="../../icons/favicon.svg" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0b3b2a" />
+
+<meta property="og:title" content="Anything Is Shutting Down: What It Means for Vibe Coded Apps" />
+<meta property="og:description" content="Anything, the AI app builder, is closing. Here are the dates, what to do if your app lives there, and how to build with vibe coding without losing your product." />
+<meta property="og:url" content="https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/" />
+<meta property="og:site_name" content="Samama Tahir" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:image" content="https://samamatahir.com/images/anything-shutting-down-vibe-coding-og.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Anything is shutting down: what every vibe coder should learn from it. Key dates: editor turns off 11 December 2026, apps go offline 4 January 2027, data deleted 4 March 2027. By Samama Tahir." />
+<meta property="article:published_time" content="2026-12-09" />
+<meta property="article:modified_time" content="2026-12-09" />
+<meta property="article:author" content="https://samamatahir.com/about/" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Anything Is Shutting Down: What It Means for Vibe Coded Apps" />
+<meta name="twitter:description" content="Anything, the AI app builder, is closing. Here are the dates, what to do if your app lives there, and how to build with vibe coding without losing your product." />
+<meta name="twitter:image" content="https://samamatahir.com/images/anything-shutting-down-vibe-coding-og.jpg" />
+<meta name="twitter:image:alt" content="Anything is shutting down: what every vibe coder should learn from it. Key dates: editor turns off 11 December 2026, apps go offline 4 January 2027, data deleted 4 March 2027. By Samama Tahir." />
+
+<link rel="preload" href="../../fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+<link rel="stylesheet" href="../../css/styles.min.css?v=20261015a" />
+<link rel="stylesheet" href="../../css/responsive.min.css?v=20261015c" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://samamatahir.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://samamatahir.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Anything is shutting down: lessons for vibe coders",
+      "item": "https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Anything is shutting down. Here is what every vibe coder should learn from it.",
+  "description": "Anything, the AI app builder, is closing. Here are the dates, what to do if your app lives there, and how to build with vibe coding without losing your product.",
+  "url": "https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/",
+  "mainEntityOfPage": "https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/",
+  "inLanguage": "en",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@id": "https://samamatahir.com/#person"
+  },
+  "publisher": {
+    "@id": "https://samamatahir.com/#business"
+  },
+  "image": {"@type": "ImageObject", "url": "https://samamatahir.com/images/anything-shutting-down-vibe-coding-og.jpg", "width": 1200, "height": 630, "caption": "Anything is shutting down: what every vibe coder should learn from it. Key dates: editor turns off 11 December 2026, apps go offline 4 January 2027, data deleted 4 March 2027. By Samama Tahir."},
+  "wordCount": 1751,
+  "about": [
+    {
+      "@type": "Organization",
+      "name": "Anything",
+      "url": "https://www.anything.com/"
+    },
+    {
+      "@type": "Thing",
+      "name": "Vibe coding"
+    }
+  ],
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://samamatahir.com/blog/#blog",
+    "url": "https://samamatahir.com/blog/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When does Anything shut down?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The editor turns off on 11 December 2026. Hosting ends and apps go offline on 4 January 2027. Projects that aren't exported by 4 March 2027 are permanently deleted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is Anything closing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The company hasn't given a reason. In an email to users it said it is taking Anything in \"a new direction\". In 2026 its iPhone app was removed from the App Store twice, and it faced strong competition from Replit and Lovable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I keep my Anything app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if you act in time. Export a zip with your code, database, assets and secrets from anything.com/migrate, then move it to Replit or another host. Do it before 11 December 2026 if you still need to make changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to a domain I bought through Anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask by 11 December 2026 to have it moved to your own name.com account for free, or start a transfer to another registrar by 28 December 2026. The domain must be at least 60 days old to transfer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is vibe coding safe for a real business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is great for prototypes and internal tools. For apps with real users, payments or personal data, keep the code in your own accounts and have a developer review the security before launch."
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<header class="site-header" id="site-header">
+  <div class="container">
+    <a href="../../" class="logo">
+      <span class="logo-mark" aria-hidden="true">ST</span>
+      <span class="logo-name">Samama <span class="accent">Tahir</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <ul>
+        <li class="nav-dropdown">
+          <a href="../../services/">
+            <span class="nav-star" aria-hidden="true">✦</span>Services
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown-menu nav-mega">
+            <li class="nav-mega-col">
+              <a href="../../services/web-development/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-green);"></span>Web Development</a>
+              <ul class="nav-mega-sub">
+                <li><a href="../../services/web-development/shopify-developer/">Shopify Development</a></li>
+                <li><a href="../../services/web-development/wordpress-developer/">WordPress Development</a></li>
+                <li><a href="../../services/web-development/online-store/">Online Stores</a></li>
+                <li><a href="../../services/web-development/custom-web-apps/">Custom Web Apps</a></li>
+                <li><a href="../../web-developer-porto/">Web Developer in Porto</a></li>
+              </ul>
+            </li>
+            <li class="nav-mega-col">
+              <a href="../../services/marketing/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-yellow);"></span>Marketing</a>
+              <ul class="nav-mega-sub">
+                <li><a href="../../services/marketing/local-seo/">Local SEO</a></li>
+                <li><a href="../../services/marketing/seo-consultant/">SEO Consultant</a></li>
+                <li><a href="../../services/marketing/google-business-profile/">Google Business Profile</a></li>
+                <li><a href="../../services/marketing/google-ads/">Google Ads</a></li>
+                <li><a href="../../services/marketing/meta-ads/">Meta Ads</a></li>
+                <li><a href="../../services/marketing/ga4-analytics/">GA4 and Analytics</a></li>
+              </ul>
+              <a href="../../services/ai-automation/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-red);"></span>AI &amp; Automation</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../work/">Work</a></li>
+        <li><a href="../../products/">Products</a></li>
+        <li><a href="../../faq/">FAQ</a></li>
+        <li><a href="../../blog/">Blog</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div style="display: flex; align-items: center; gap: 0.75rem;">
+      <div class="lang-switch">
+        <span class="is-active" aria-current="page">EN</span>
+        <a href="../../pt/blog/anything-encerra-licoes-vibe-coding/" hreflang="pt-PT">PT</a>
+      </div>
+
+      <a href="../../contact/" class="btn btn-primary header-cta">Let's talk</a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <ul>
+      <li class="mobile-nav-services">
+        <a href="../../services/"><span class="nav-star" aria-hidden="true">✦</span>Services</a>
+        <ul class="mobile-nav-submenu nav-mega">
+          <li class="nav-mega-col">
+            <a href="../../services/web-development/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-green);"></span>Web Development</a>
+            <ul class="nav-mega-sub">
+              <li><a href="../../services/web-development/shopify-developer/">Shopify Development</a></li>
+              <li><a href="../../services/web-development/wordpress-developer/">WordPress Development</a></li>
+              <li><a href="../../services/web-development/online-store/">Online Stores</a></li>
+              <li><a href="../../services/web-development/custom-web-apps/">Custom Web Apps</a></li>
+              <li><a href="../../web-developer-porto/">Web Developer in Porto</a></li>
+            </ul>
+          </li>
+          <li class="nav-mega-col">
+            <a href="../../services/marketing/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-yellow);"></span>Marketing</a>
+            <ul class="nav-mega-sub">
+              <li><a href="../../services/marketing/local-seo/">Local SEO</a></li>
+              <li><a href="../../services/marketing/seo-consultant/">SEO Consultant</a></li>
+              <li><a href="../../services/marketing/google-business-profile/">Google Business Profile</a></li>
+              <li><a href="../../services/marketing/google-ads/">Google Ads</a></li>
+              <li><a href="../../services/marketing/meta-ads/">Meta Ads</a></li>
+              <li><a href="../../services/marketing/ga4-analytics/">GA4 and Analytics</a></li>
+            </ul>
+            <a href="../../services/ai-automation/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-red);"></span>AI &amp; Automation</a>
+          </li>
+        </ul>
+      </li>
+      <li><a href="../../about/">About</a></li>
+      <li><a href="../../work/">Work</a></li>
+      <li><a href="../../products/">Products</a></li>
+      <li><a href="../../faq/">FAQ</a></li>
+      <li><a href="../../blog/">Blog</a></li>
+      <li><a href="../../contact/">Contact</a></li>
+      <li><a href="../../contact/" class="btn btn-primary btn-block">Let's talk</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <a href="../../" class="breadcrumb-home">
+        <svg class="breadcrumb-home-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg>
+        Home
+      </a>
+      <svg class="breadcrumb-sep" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <a href="../../blog/">Blog</a>
+      <svg class="breadcrumb-sep" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <span class="breadcrumb-current" aria-current="page">Anything is shutting down: lessons for vibe coders</span>
+    </div>
+  </nav>
+
+  <!-- Intro -->
+  <section class="section section--dark page-intro">
+    <div class="container">
+      <span class="hero-badge">Custom Web Apps</span>
+      <h1 class="text-balance">Anything is shutting down. Here is what every vibe coder should learn from it.</h1>
+      <p style="font-size: 1.15rem; margin-top: var(--space-3); max-width: 46rem;">The dates, what to do this week if your app lives on Anything, and how to use AI app builders without losing your product.</p>
+      <p class="post-meta">By Samama Tahir · <time datetime="2026-12-09">9 December 2026</time> · 8 min read</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="post-content">
+        <details class="post-toc" open>
+          <summary>In this article</summary>
+          <ol>
+            <li><a href="#what-happened">What happened</a></li>
+            <li><a href="#the-dates-that-matter">The dates that matter</a></li>
+            <li><a href="#why-is-it-closing">Why is it closing?</a></li>
+            <li><a href="#if-your-app-is-on-anything-do-this-today">If your app is on Anything, do this today</a></li>
+            <li><a href="#the-real-lesson-you-were-renting-not-owning">The real lesson: you were renting, not owning</a></li>
+            <li><a href="#why-vibe-coding-is-genuinely-good">Why vibe coding is genuinely good</a></li>
+            <li><a href="#where-it-falls-short">Where it falls short</a></li>
+            <li><a href="#why-you-should-never-rely-on-it-100">Why you should never rely on it 100%</a></li>
+            <li><a href="#if-youre-building-a-product-with-vibe-coding">If you're building a product with vibe coding</a></li>
+            <li><a href="#how-to-end-a-product-the-right-way">How to end a product the right way</a></li>
+            <li><a href="#if-youre-a-user-of-a-vibe-coded-product">If you're a user of a vibe-coded product</a></li>
+            <li><a href="#the-bottom-line">The bottom line</a></li>
+            <li><a href="#sources">Sources</a></li>
+          </ol>
+        </details>
+        <p style="padding: var(--space-3); border-left: 4px solid var(--color-yellow); background-color: var(--color-bg-alt); border-radius: var(--radius-sm);"><strong>Last checked:</strong> 9 December 2026, against Anything's official closure page. If you have an app on Anything, the editor turns off on <strong>Thursday, 11 December 2026</strong>. That is two days from now.</p>
+        <p>Last weekend, thousands of people opened their inbox and found out the app they built is going offline.</p>
+        <p><a href="https://www.anything.com/" rel="noopener">Anything</a> (anything.com), the AI app builder where you describe an app in plain English and it builds it for you, is closing its app builder. New signups are already closed. In a few weeks, the apps people built there will stop working.</p>
+        <p>If you have an app on Anything, this post tells you exactly what to do and when. If you don't, keep reading anyway. This will happen again with another tool, and the people who come out fine will be the ones who planned for it.</p>
+
+        <h2 id="what-happened">What happened</h2>
+        <p>Anything is a San Francisco startup. In September 2025 it raised $11 million at a $100 million valuation, after hitting $2 million in annual revenue in its first two weeks. It spent $2 million buying the anything.com domain, and the company says 1.5 million people have built with it.</p>
+        <p>Now it is winding down. In an email to users over the weekend of 6 December 2026, the company said it is taking Anything in "a new direction" and will no longer be an AI app builder. Skydive, the AI agent platform it launched in August, is closing too, on 4 January 2027.</p>
+
+        <h2 id="the-dates-that-matter">The dates that matter</h2>
+        <ul>
+          <li><strong>Now until 11 December 2026:</strong> new signups are closed for good, but everything else still works. You can export and migrate as often as you like. This is the time to move.</li>
+          <li><strong>11 December 2026:</strong> the editor turns off. You can't change your app or start a new project. Published apps stay live.</li>
+          <li><strong>4 January 2027:</strong> hosting turns off and apps go offline. Your <code>.created.app</code> address may stop working, so point your domain at the new host before this date.</li>
+          <li><strong>4 March 2027:</strong> last day to export. After this, your code, database, files and secrets are deleted permanently.</li>
+        </ul>
+        <p><strong>If you bought a domain through Anything,</strong> you have two options:</p>
+        <ul>
+          <li><strong>Free: ask by 11 December 2026</strong> to have the domain moved to your own name.com account. There's no fee. You create a name.com account, fill in the contact details, verify your email and send your account code to Anything's support.</li>
+          <li><strong>Transfer to another registrar: start by 28 December 2026.</strong> The domain has to be at least 60 days old, a transfer takes about 5 days, and the new registrar charges for a year of registration.</li>
+        </ul>
+        <p>Either way, set up your DNS records at the new place before the move finishes, so your site and email keep working.</p>
+
+        <h2 id="why-is-it-closing">Why is it closing?</h2>
+        <p>Anything hasn't said why. Its closure page only says it is "winding down app building and hosting."</p>
+        <p>What we do know is that it had a rough year:</p>
+        <ul>
+          <li><strong>Apple removed its iPhone app from the App Store twice in 2026.</strong> Apple said the app broke a rule (Guideline 2.5.2) that stops apps from running code that changes how they or other apps work. For a tool whose whole point is to build and preview apps on your phone, that hurt.</li>
+          <li><strong>The market is crowded.</strong> Anything was competing with Replit, Lovable and many others, all doing the same thing with bigger budgets.</li>
+          <li><strong>It isn't the only one.</strong> Mocha, another AI app builder, shut down on 1 August. Rocket, an Indian rival, is closing on 31 December.</li>
+        </ul>
+        <p>So "why" is partly unknown. The pattern isn't. Many AI app builders launched in the last two years, and not all of them will survive. Some will close, some will be bought, some will change direction overnight.</p>
+
+        <h2 id="if-your-app-is-on-anything-do-this-today">If your app is on Anything, do this today</h2>
+        <p>Don't wait for Thursday. Once the editor is off on 11 December, you can't fix anything that breaks during the move.</p>
+        <ol>
+          <li><strong>Go to <a href="https://www.anything.com/migrate" rel="noopener">anything.com/migrate</a> while logged in.</strong> It works on free and paid accounts.</li>
+          <li><strong>Export everything.</strong> "Export all" emails you one zip with your code, database, assets and secrets. Save it in two places.</li>
+          <li><strong>Pick a new home.</strong> Anything recommends Replit and gives you a step-by-step import. Zips up to 200 MB go straight into Replit; for bigger projects, export the code and secrets first, then the database and assets separately. Move one project at a time. You can also hand the zip to a developer and host it anywhere.</li>
+          <li><strong>Sort out your domain now.</strong> Ask for the free name.com move by 11 December, or start a transfer by 28 December, and point it at the new app before 4 January so your users never see a dead link.</li>
+          <li><strong>Test the new version properly.</strong> Sign up, log in, pay, submit a form. Do everything a real user does.</li>
+          <li><strong>Release Stripe last.</strong> If your app takes payments, use "Release Stripe account" on the migrate page only after the new app is live and tested. Doing it earlier stops your payments from going through.</li>
+          <li><strong>Tell your users</strong> about the change before 4 January, not after.</li>
+        </ol>
+
+        <h2 id="the-real-lesson-you-were-renting-not-owning">The real lesson: you were renting, not owning</h2>
+        <p>When you build on an AI app builder, it feels like you own an app. Most of the time you are renting one.</p>
+        <p>The platform holds your code, your database, your hosting, your login system, and sometimes your domain. That is why it feels so easy. It is also why one email from them can switch your product off.</p>
+        <p>That doesn't make vibe coding bad. It means you need to know what you control and what you don't.</p>
+
+        <h2 id="why-vibe-coding-is-genuinely-good">Why vibe coding is genuinely good</h2>
+        <p>I build websites and <a href="../../services/web-development/custom-web-apps/">web apps</a> for a living, and I use AI every day. I'm not here to scare you off it.</p>
+        <ul>
+          <li><strong>Speed.</strong> You can go from idea to working prototype in an afternoon. That used to take weeks.</li>
+          <li><strong>Cheap testing.</strong> You can find out if anyone wants your idea before spending thousands on it.</li>
+          <li><strong>Anyone can build.</strong> A shop owner, a teacher or a founder without a tech partner can make something real.</li>
+          <li><strong>Great for internal tools.</strong> Calculators, dashboards, booking forms and small tools you use yourself are a perfect fit.</li>
+        </ul>
+
+        <h2 id="where-it-falls-short">Where it falls short</h2>
+        <ul>
+          <li><strong>Security.</strong> This is the big one. Security firm Escape.tech scanned 5,600 live vibe-coded apps and found more than 2,000 vulnerabilities and over 400 exposed secrets, like API keys left in public code. Another test built the same apps with five popular AI coding tools and found 69 vulnerabilities across 15 apps. The AI makes something that works. It doesn't always make something that is safe.</li>
+          <li><strong>You can't fix what you don't understand.</strong> When something breaks at 2am and the AI keeps going in circles, someone has to read the code.</li>
+          <li><strong>Platform risk.</strong> As Anything just showed, the tool can disappear, change its prices or get blocked by Apple.</li>
+          <li><strong>It gets messy as it grows.</strong> Small apps are fine. Big apps with users, payments and data need structure that AI doesn't plan for on its own.</li>
+        </ul>
+
+        <h2 id="why-you-should-never-rely-on-it-100">Why you should never rely on it 100%</h2>
+        <p>Because nobody is responsible for it except you.</p>
+        <p>When a developer builds your app, someone understands how it works. When a platform builds it, the platform's priorities come first, not yours. If they pivot, run out of money or get removed from an app store, your product goes with them.</p>
+        <p>Use AI to build faster. Don't use it as a reason to stop owning your product.</p>
+
+        <h2 id="if-youre-building-a-product-with-vibe-coding">If you're building a product with vibe coding</h2>
+        <p>Here's what I'd do from day one:</p>
+        <ol>
+          <li><strong>Put your code in your own GitHub.</strong> Not just in the builder. Sync it or export it every week.</li>
+          <li><strong>Buy your domain yourself,</strong> at a registrar you control. Never only through the builder.</li>
+          <li><strong>Own your database.</strong> Use a database in your own account, or at least make sure you can export it anytime.</li>
+          <li><strong>Keep API keys and payment accounts in your name.</strong> Stripe, Google login, email sending. They should belong to you, not the platform.</li>
+          <li><strong>Plan your exit before you launch.</strong> Ask: if this tool closed tomorrow, how long would it take me to move? If the answer is "I don't know", find out now.</li>
+          <li><strong>Get a human review before real users arrive.</strong> Especially before you take payments or store personal data. One security check costs far less than one leak.</li>
+          <li><strong>Write down how your app works.</strong> A short note on what it does and where everything lives will save you days later.</li>
+        </ol>
+
+        <h2 id="how-to-end-a-product-the-right-way">How to end a product the right way</h2>
+        <p>Sometimes you are the one who has to shut something down. Anything actually did several things right, and you can copy them:</p>
+        <ul>
+          <li><strong>Give people time.</strong> Weeks, not days. Months if you can.</li>
+          <li><strong>Make export easy.</strong> One button, everything included.</li>
+          <li><strong>Show a clear timeline</strong> with real dates.</li>
+          <li><strong>Point people somewhere else</strong> so they aren't left alone.</li>
+          <li><strong>Say clearly what happens to money</strong> people already paid: subscriptions, credits and domains.</li>
+        </ul>
+        <p>The worst way to end a product is silently. Your users trusted you. Leave them able to carry on without you.</p>
+
+        <h2 id="if-youre-a-user-of-a-vibe-coded-product">If you're a user of a vibe-coded product</h2>
+        <p>You might not build apps, but you probably use small tools built this way. A few habits will protect you:</p>
+        <ul>
+          <li>Check that you can export your data, and do it now and then.</li>
+          <li>Look at who is behind it. A real company with a real address and contact is a better sign than an anonymous landing page.</li>
+          <li>Don't put sensitive data in brand new tools until they've proven themselves. That means passwords, ID documents and client records.</li>
+          <li>Have a plan B for anything your business depends on.</li>
+        </ul>
+
+        <h2 id="the-bottom-line">The bottom line</h2>
+        <p>Anything closing isn't the end of vibe coding. It's a reminder of how to use it.</p>
+        <p>Build fast with AI. Own your code, your domain and your data. Get a human to look at the parts that matter. And plan for the day your tool disappears, because for 1.5 million people it just did.</p>
+
+        <aside class="post-cta" aria-label="Not sure what you'd do if your builder closed?">
+          <h2>Not sure what you'd do if your builder closed?</h2>
+          <p>If you have an app on Anything, Lovable, Replit or any other builder, send me a message. I'll look at what you have and tell you honestly how to make it safe and yours.</p>
+          <a href="../../contact/" class="btn btn-primary">Let's talk about your project</a>
+        </aside>
+
+        <h2 id="sources">Sources</h2>
+        <ul class="post-sources">
+          <li><a href="https://www.anything.com/docs/closure" rel="noopener">Anything: closure page (dates, export, domains, Stripe)</a></li>
+          <li><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" rel="noopener">TechCrunch: Anything shuts down its AI app builder (6 December 2026)</a></li>
+          <li><a href="https://techcrunch.com/2025/09/29/vibe-coding-startup-anything-nabs-a-100m-valuation-after-hitting-2m-arr-in-its-first-two-weeks/" rel="noopener">TechCrunch: the 2025 funding round</a></li>
+          <li><a href="https://techcrunch.com/2026/04/14/how-vibe-coding-app-anything-is-rebuilding-after-getting-booted-from-the-app-store-twice/" rel="noopener">TechCrunch: the App Store removals</a></li>
+          <li><a href="https://www.macrumors.com/2026/03/30/apple-pulls-vibe-coding-app/" rel="noopener">MacRumors: Apple and Guideline 2.5.2</a></li>
+          <li><a href="https://dev.to/precogs_ai/vibe-coding-is-shipping-cves-the-security-crisis-no-one-is-talking-about-loudly-enough-33k5" rel="noopener">Security findings in vibe-coded apps (Escape.tech scan)</a></li>
+          <li><a href="https://www.securityweek.com/vibe-coding-tested-ai-agents-nail-sqli-but-fail-miserably-on-security-controls/" rel="noopener">SecurityWeek: AI coding tools tested on security</a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-heading" class="text-balance">Questions people ask</h2>
+      </div>
+      <div class="faq-list">
+          <details class="faq-item">
+            <summary>When does Anything shut down?</summary>
+            <p>The editor turns off on 11 December 2026. Hosting ends and apps go offline on 4 January 2027. Projects that aren't exported by 4 March 2027 are permanently deleted.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why is Anything closing?</summary>
+            <p>The company hasn't given a reason. In an email to users it said it is taking Anything in "a new direction". In 2026 its iPhone app was removed from the App Store twice, and it faced strong competition from Replit and Lovable.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I keep my Anything app?</summary>
+            <p>Yes, if you act in time. Export a zip with your code, database, assets and secrets from anything.com/migrate, then move it to Replit or another host. Do it before 11 December 2026 if you still need to make changes.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens to a domain I bought through Anything?</summary>
+            <p>Ask by 11 December 2026 to have it moved to your own name.com account for free, or start a transfer to another registrar by 28 December 2026. The domain must be at least 60 days old to transfer.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is vibe coding safe for a real business?</summary>
+            <p>It is great for prototypes and internal tools. For apps with real users, payments or personal data, keep the code in your own accounts and have a developer review the security before launch.</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p>Samama Tahir</p>
+        <p style="margin-top: 0.5rem;">Full-Stack Web Developer &amp; Digital Growth Specialist</p>
+        <p style="margin-top: 0.5rem;">Porto, Portugal</p>
+      </div>
+      <div>
+        <p class="footer-heading">Navigate</p>
+        <div class="footer-links">
+          <a href="../../">Home</a>
+          <a href="../../services/">Services</a>
+          <a href="../../about/">About</a>
+          <a href="../../work/">Portfolio</a>
+          <a href="../../products/">Products</a>
+          <a href="../../faq/">FAQ</a>
+          <a href="../../blog/">Blog</a>
+          <a href="../../pt/" hreflang="pt-PT" lang="pt-PT">Português</a>
+        </div>
+      </div>
+      <div class="footer-services">
+        <p class="footer-heading">Web Development</p>
+        <div class="footer-links">
+          <a href="../../services/web-development/">Web Development</a>
+          <a href="../../services/web-development/shopify-developer/">Shopify Development</a>
+          <a href="../../services/web-development/wordpress-developer/">WordPress Development</a>
+          <a href="../../services/web-development/wordpress-developer/hire/">Hire a WordPress Developer</a>
+          <a href="../../services/web-development/online-store/">Online Stores</a>
+          <a href="../../services/web-development/custom-web-apps/">Custom Web Apps</a>
+          <a href="../../web-developer-porto/">Web Developer in Porto</a>
+        </div>
+      </div>
+      <div class="footer-services">
+        <p class="footer-heading">Marketing &amp; Automation</p>
+        <div class="footer-links">
+          <a href="../../services/marketing/">Marketing</a>
+          <a href="../../services/marketing/local-seo/">Local SEO</a>
+          <a href="../../services/marketing/seo-consultant/">SEO Consultant</a>
+          <a href="../../services/marketing/google-business-profile/">Google Business Profile</a>
+          <a href="../../services/marketing/google-ads/">Google Ads</a>
+          <a href="../../services/marketing/meta-ads/">Meta Ads</a>
+          <a href="../../services/marketing/ga4-analytics/">GA4 and Analytics</a>
+          <a href="../../services/ai-automation/">AI &amp; Automation</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Contact</p>
+        <div class="footer-links">
+          <a href="mailto:hello@samamatahir.com">hello@samamatahir.com</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Social</p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/samama-tahir" target="_blank" rel="noopener noreferrer me">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Samama Tahir. All rights reserved.</span>
+      <nav class="footer-legal" aria-label="Legal">
+        <a href="../../privacy/" data-privacy-link>Privacy policy</a>
+        <button type="button" data-cookie-settings>Cookie settings</button>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../../js/main.min.js?v=20261014d" defer></script>
+</body>
+</html>

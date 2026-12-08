@@ -43,6 +43,7 @@ Pricing is not listed on the site. Every project gets a written fixed quote afte
 ## Blog
 
 - [Blog](https://samamatahir.com/blog/): guides on web development, ecommerce and analytics.
+  - [Anything is shutting down: what vibe coders should learn from it](https://samamatahir.com/blog/anything-shutting-down-vibe-coding-lessons/)
   - [How to hire a WordPress developer: a practical checklist](https://samamatahir.com/blog/how-to-hire-a-wordpress-developer/)
   - [Ecommerce website development cost: what really drives it](https://samamatahir.com/blog/ecommerce-website-development-cost/)
   - [GA4 setup guide: a step-by-step checklist](https://samamatahir.com/blog/ga4-setup-guide/)
@@ -89,6 +90,7 @@ Pricing is not listed on the site. Every project gets a written fixed quote afte
 - [GA4 e Google Tag Manager](https://samamatahir.com/pt/servicos/marketing-digital/ga4-analytics/)
 - [IA e automação](https://samamatahir.com/pt/servicos/automacao-ia/)
 - [Blog em português](https://samamatahir.com/pt/blog/)
+  - [O Anything vai fechar: lições sobre vibe coding](https://samamatahir.com/pt/blog/anything-encerra-licoes-vibe-coding/)
   - [Quanto custa um site em Portugal?](https://samamatahir.com/pt/blog/quanto-custa-um-site-em-portugal/)
   - [O que é SEO? Um guia simples para pequenas empresas](https://samamatahir.com/pt/blog/o-que-e-seo/)
   - [Como criar uma loja online em Portugal, passo a passo](https://samamatahir.com/pt/blog/como-criar-loja-online/)
