@@ -35,6 +35,15 @@ Pricing is not listed on the site. Every project gets a written fixed quote afte
 - [Mappings for Wealthbox](https://samamatahir.com/products/mappings-for-wealthbox/): WordPress plugin by Samama Tahir that sends Gravity Forms submissions into Wealthbox CRM as contacts. Free version (standard contact fields, create only) and Pro for $49 one time per site (custom fields, update or create and update by email or phone, sync logs, GP Nested Forms). Independent, not made by Wealthbox.
 - [Mappings for Wealthbox documentation](https://samamatahir.com/products/mappings-for-wealthbox/docs/): installation, Wealthbox connection, field mapping, Pro features and developer hooks.
 
+## Free tools
+
+All tools run in the browser; nothing typed is sent or stored.
+
+- [Tools](https://samamatahir.com/tools/): free tools by Samama Tahir for SEO, analytics and everyday conversions.
+- [SERP preview tool](https://samamatahir.com/tools/serp-preview/): check how a page title and meta description look in Google on desktop and mobile, with character and pixel counts.
+- [UTM builder](https://samamatahir.com/tools/utm-builder/): add utm_source, utm_medium, utm_campaign, utm_id, utm_term and utm_content to a link for GA4 campaign tracking.
+- [CM to inches converter](https://samamatahir.com/tools/cm-to-inches-converter/): convert cm, inches, feet, mm and metres, and height in feet and inches to cm (1 in = 2.54 cm exactly).
+
 ## About
 
 - [About Samama Tahir](https://samamatahir.com/about/): background, experience and education (Bachelor's, Computer Engineering, Mirpur University of Science and Technology, 2013 to 2017, and Master's, Computer Engineering (Digital System Design), University of Engineering and Technology, Taxila, 2018 to 2021).
@@ -72,6 +81,10 @@ Pricing is not listed on the site. Every project gets a written fixed quote afte
 - [Portefólio](https://samamatahir.com/pt/portefolio/)
 - [Produtos](https://samamatahir.com/pt/produtos/)
 - [Mappings for Wealthbox](https://samamatahir.com/pt/produtos/mappings-for-wealthbox/) ([documentação](https://samamatahir.com/pt/produtos/mappings-for-wealthbox/documentacao/))
+- [Ferramentas grátis](https://samamatahir.com/pt/ferramentas/)
+  - [Pré-visualização do Google](https://samamatahir.com/pt/ferramentas/pre-visualizacao-google/)
+  - [Gerador de UTM](https://samamatahir.com/pt/ferramentas/gerador-utm/)
+  - [Conversor de cm para polegadas](https://samamatahir.com/pt/ferramentas/conversor-cm-polegadas/)
 - [Perguntas frequentes](https://samamatahir.com/pt/faq/)
 - [Contacto](https://samamatahir.com/pt/contacto/)
 - [Criação de sites](https://samamatahir.com/pt/servicos/criacao-de-sites/)

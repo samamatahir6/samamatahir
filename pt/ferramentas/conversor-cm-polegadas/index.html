@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Consent Mode v2: analytics stays off until the visitor accepts in the
+     cookie banner (main.js). A saved choice is applied before the tag loads.
+     gtag.js itself is only fetched after the first scroll, tap or key press,
+     or when the visitor accepts, so it never competes with the first paint. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  var stConsent = null;
+  try { stConsent = localStorage.getItem('st-consent'); } catch (e) {}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: stConsent === 'granted' ? 'granted' : 'denied'
+  });
+  gtag('js', new Date());
+  gtag('config', 'G-YJFSYZGMZ0');
+  (function () {
+    var loaded = false;
+    var events = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    window.stLoadGtag = function () {
+      if (loaded) return;
+      loaded = true;
+      events.forEach(function (e) { removeEventListener(e, window.stLoadGtag, true); });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-YJFSYZGMZ0';
+      document.head.appendChild(s);
+    };
+    events.forEach(function (e) { addEventListener(e, window.stLoadGtag, { capture: true, passive: true }); });
+  })();
+</script>
+<meta name="google-site-verification" content="oLhvVviP_3qNn2b8NzwVnnxUHcvkgvL6s7S6BkeYgJ4" />
+<title>Conversor de cm para Polegadas (e Pés, mm e Metros)</title>
+<meta name="description" content="Converta cm em polegadas, polegadas em cm, pés em cm e mais. Conversor grátis com pés e polegadas para a altura e tabelas de referência." />
+<link rel="canonical" href="https://samamatahir.com/pt/ferramentas/conversor-cm-polegadas/" />
+<link rel="alternate" hreflang="en" href="https://samamatahir.com/tools/cm-to-inches-converter/" />
+<link rel="alternate" hreflang="pt-PT" href="https://samamatahir.com/pt/ferramentas/conversor-cm-polegadas/" />
+<link rel="alternate" hreflang="x-default" href="https://samamatahir.com/tools/cm-to-inches-converter/" />
+<link rel="icon" type="image/svg+xml" href="../../../icons/favicon.svg" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0b3b2a" />
+
+<meta property="og:title" content="Conversor de cm para Polegadas (e Pés, mm e Metros)" />
+<meta property="og:description" content="Converta cm em polegadas, polegadas em cm, pés em cm e mais. Conversor grátis com pés e polegadas para a altura e tabelas de referência." />
+<meta property="og:url" content="https://samamatahir.com/pt/ferramentas/conversor-cm-polegadas/" />
+<meta property="og:site_name" content="Samama Tahir" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_PT" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:image" content="https://samamatahir.com/images/samama-tahir-web-developer-porto-og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Samama Tahir, programador web freelance no Porto" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Conversor de cm para Polegadas (e Pés, mm e Metros)" />
+<meta name="twitter:description" content="Converta cm em polegadas, polegadas em cm, pés em cm e mais. Conversor grátis com pés e polegadas para a altura e tabelas de referência." />
+<meta name="twitter:image" content="https://samamatahir.com/images/samama-tahir-web-developer-porto-og.jpg" />
+<meta name="twitter:image:alt" content="Samama Tahir, programador web freelance no Porto" />
+
+<link rel="preload" href="../../../fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+<link rel="stylesheet" href="../../../css/styles.min.css?v=20261209a" />
+<link rel="stylesheet" href="../../../css/responsive.min.css?v=20261209a" />
+<link rel="stylesheet" href="../../../css/tools.css?v=20261209a" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://samamatahir.com/pt/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ferramentas",
+      "item": "https://samamatahir.com/pt/ferramentas/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Conversor de cm para polegadas",
+      "item": "https://samamatahir.com/pt/ferramentas/conversor-cm-polegadas/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Conversor de cm para polegadas",
+  "url": "https://samamatahir.com/pt/ferramentas/conversor-cm-polegadas/",
+  "description": "Converta cm em polegadas, polegadas em cm, pés em cm e mais. Conversor grátis com pés e polegadas para a altura e tabelas de referência.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "pt-PT",
+  "author": {
+    "@id": "https://samamatahir.com/#person"
+  },
+  "publisher": {
+    "@id": "https://samamatahir.com/#business"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como converter cm em polegadas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divida o número de centímetros por 2,54. Por exemplo, 50 cm ÷ 2,54 = 19,69 polegadas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quantos cm tem uma polegada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Exatamente 2,54 cm. É a definição internacional da polegada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quantos cm são 5 pés e 10 polegadas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "177,8 cm. 5 pés e 10 polegadas são 70 polegadas, e 70 × 2,54 = 177,8."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quantas polegadas tem um pé?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doze. Um pé tem 12 polegadas, ou 30,48 cm."
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">Saltar para o conteúdo</a>
+
+<header class="site-header" id="site-header">
+  <div class="container">
+    <a href="../../../pt/" class="logo">
+      <span class="logo-mark" aria-hidden="true">ST</span>
+      <span class="logo-name">Samama <span class="accent">Tahir</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Principal">
+      <ul>
+        <li class="nav-dropdown">
+          <a href="../../../pt/servicos/">
+            <span class="nav-star" aria-hidden="true">✦</span>Serviços
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown-menu nav-mega">
+            <li class="nav-mega-col">
+              <a href="../../../pt/servicos/criacao-de-sites/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-green);"></span>Desenvolvimento Web</a>
+              <ul class="nav-mega-sub">
+                <li><a href="../../../pt/servicos/criacao-de-sites/programador-shopify/">Programador Shopify</a></li>
+                <li><a href="../../../pt/servicos/criacao-de-sites/wordpress/">Sites WordPress</a></li>
+                <li><a href="../../../pt/servicos/criacao-de-sites/criar-loja-online/">Criar Loja Online</a></li>
+                <li><a href="../../../pt/servicos/criacao-de-sites/aplicacoes-web/">Aplicações Web</a></li>
+                <li><a href="../../../pt/criacao-de-sites-porto/">Criação de Sites no Porto</a></li>
+                <li><a href="../../../pt/criacao-de-sites-vila-nova-de-gaia/">Criação de Sites em Gaia</a></li>
+              </ul>
+            </li>
+            <li class="nav-mega-col">
+              <a href="../../../pt/servicos/marketing-digital/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-yellow);"></span>Marketing</a>
+              <ul class="nav-mega-sub">
+                <li><a href="../../../pt/servicos/marketing-digital/consultor-seo/">Consultor SEO</a></li>
+                <li><a href="../../../pt/servicos/marketing-digital/google-meu-negocio/">Google Meu Negócio</a></li>
+                <li><a href="../../../pt/servicos/marketing-digital/google-ads/">Google Ads</a></li>
+                <li><a href="../../../pt/servicos/marketing-digital/anuncios-facebook-instagram/">Anúncios Facebook e Instagram</a></li>
+                <li><a href="../../../pt/servicos/marketing-digital/ga4-analytics/">GA4 e Analítica</a></li>
+              </ul>
+              <a href="../../../pt/servicos/automacao-ia/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-red);"></span>IA e Automação</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="../../../pt/sobre/">Sobre</a></li>
+        <li><a href="../../../pt/portefolio/">Portefólio</a></li>
+        <li><a href="../../../pt/produtos/">Produtos</a></li>
+        <li><a href="../../../pt/ferramentas/" aria-current="page">Ferramentas</a></li>
+        <li><a href="../../../pt/faq/">FAQ</a></li>
+        <li><a href="../../../pt/blog/">Blog</a></li>
+        <li><a href="../../../pt/contacto/">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div style="display: flex; align-items: center; gap: 0.75rem;">
+      <div class="lang-switch">
+        <a href="../../../tools/cm-to-inches-converter/" hreflang="en">EN</a>
+        <span class="is-active" aria-current="page">PT</span>
+      </div>
+
+      <a href="../../../pt/contacto/" class="btn btn-primary header-cta">Vamos falar</a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Alternar menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Móvel">
+    <ul>
+      <li class="mobile-nav-services">
+        <a href="../../../pt/servicos/"><span class="nav-star" aria-hidden="true">✦</span>Serviços</a>
+        <ul class="mobile-nav-submenu nav-mega">
+          <li class="nav-mega-col">
+            <a href="../../../pt/servicos/criacao-de-sites/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-green);"></span>Desenvolvimento Web</a>
+            <ul class="nav-mega-sub">
+              <li><a href="../../../pt/servicos/criacao-de-sites/programador-shopify/">Programador Shopify</a></li>
+              <li><a href="../../../pt/servicos/criacao-de-sites/wordpress/">Sites WordPress</a></li>
+              <li><a href="../../../pt/servicos/criacao-de-sites/criar-loja-online/">Criar Loja Online</a></li>
+              <li><a href="../../../pt/servicos/criacao-de-sites/aplicacoes-web/">Aplicações Web</a></li>
+              <li><a href="../../../pt/criacao-de-sites-porto/">Criação de Sites no Porto</a></li>
+              <li><a href="../../../pt/criacao-de-sites-vila-nova-de-gaia/">Criação de Sites em Gaia</a></li>
+            </ul>
+          </li>
+          <li class="nav-mega-col">
+            <a href="../../../pt/servicos/marketing-digital/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-yellow);"></span>Marketing</a>
+            <ul class="nav-mega-sub">
+              <li><a href="../../../pt/servicos/marketing-digital/consultor-seo/">Consultor SEO</a></li>
+              <li><a href="../../../pt/servicos/marketing-digital/google-meu-negocio/">Google Meu Negócio</a></li>
+              <li><a href="../../../pt/servicos/marketing-digital/google-ads/">Google Ads</a></li>
+              <li><a href="../../../pt/servicos/marketing-digital/anuncios-facebook-instagram/">Anúncios Facebook e Instagram</a></li>
+              <li><a href="../../../pt/servicos/marketing-digital/ga4-analytics/">GA4 e Analítica</a></li>
+            </ul>
+            <a href="../../../pt/servicos/automacao-ia/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-red);"></span>IA e Automação</a>
+          </li>
+        </ul>
+      </li>
+      <li><a href="../../../pt/sobre/">Sobre</a></li>
+      <li><a href="../../../pt/portefolio/">Portefólio</a></li>
+      <li><a href="../../../pt/produtos/">Produtos</a></li>
+      <li><a href="../../../pt/ferramentas/" aria-current="page">Ferramentas</a></li>
+      <li><a href="../../../pt/faq/">FAQ</a></li>
+      <li><a href="../../../pt/blog/">Blog</a></li>
+      <li><a href="../../../pt/contacto/">Contacto</a></li>
+      <li><a href="../../../pt/contacto/" class="btn btn-primary btn-block">Vamos falar</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <nav class="breadcrumbs" aria-label="Navegação estrutural">
+    <div class="container">
+      <a href="../../../pt/" class="breadcrumb-home">
+        <svg class="breadcrumb-home-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg>
+        Início
+      </a>
+      <svg class="breadcrumb-sep" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <a href="../../../pt/ferramentas/">Ferramentas</a>
+      <svg class="breadcrumb-sep" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <span class="breadcrumb-current" aria-current="page">Conversor de cm para polegadas</span>
+    </div>
+  </nav>
+
+  <!-- Intro -->
+  <section class="section section--dark page-intro">
+    <div class="container">
+      <span class="hero-badge">Conversor</span>
+      <h1 class="text-balance">Conversor de cm para polegadas</h1>
+      <p style="font-size: 1.15rem; margin-top: var(--space-3); max-width: 46rem;">Converta entre centímetros, polegadas, pés, milímetros e metros, ou passe uma altura em pés e polegadas para cm.</p>
+    </div>
+  </section>
+
+  <!-- Tool -->
+  <section class="section" aria-label="Conversor de cm para polegadas">
+    <div class="container">
+      <div class="tool-panel converter">
+        <h2>Converter um comprimento</h2>
+        <form id="length-tool" novalidate>
+          <div class="converter-grid">
+            <div class="form-field">
+              <label for="lc-value">Escreva um número</label>
+              <input type="text" id="lc-value" class="converter-input" inputmode="decimal" autocomplete="off" value="100" />
+            </div>
+            <div class="form-field">
+              <label for="lc-from">Converter de</label>
+              <select id="lc-from"><option value="cm" selected>Centímetros (cm)</option><option value="in">Polegadas (pol)</option><option value="ft">Pés (ft)</option><option value="mm">Milímetros (mm)</option><option value="m">Metros (m)</option></select>
+            </div>
+            <button type="button" id="lc-swap" class="converter-swap" aria-label="Trocar as unidades" title="Trocar as unidades"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/></svg></button>
+            <div class="form-field">
+              <label for="lc-to">Converter para</label>
+              <select id="lc-to"><option value="cm">Centímetros (cm)</option><option value="in" selected>Polegadas (pol)</option><option value="ft">Pés (ft)</option><option value="mm">Milímetros (mm)</option><option value="m">Metros (m)</option></select>
+            </div>
+          </div>
+          <div class="converter-result">
+            <p class="converter-result-label">Resultado</p>
+            <p class="converter-result-value" id="lc-result"></p>
+            <p class="converter-result-sentence" id="lc-sentence"></p>
+          </div>
+          <p id="lc-live" class="sr-only" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="tool-panel converter">
+        <h2>Altura: pés e polegadas para cm</h2>
+        <form id="height-tool" novalidate>
+          <div class="converter-grid converter-grid--2">
+            <div class="form-field">
+              <label for="lc-ft">Pés</label>
+              <input type="text" id="lc-ft" class="converter-input" inputmode="decimal" autocomplete="off" value="5" />
+            </div>
+            <div class="form-field">
+              <label for="lc-in">Polegadas</label>
+              <input type="text" id="lc-in" class="converter-input" inputmode="decimal" autocomplete="off" value="10" />
+            </div>
+          </div>
+          <div class="converter-result">
+            <p class="converter-result-label">Resultado</p>
+            <p class="converter-result-value" id="lc-height-result"></p>
+            <p class="converter-result-sentence" id="lc-height-sentence"></p>
+          </div>
+          <p id="lc-height-live" class="sr-only" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <script id="tool-i18n" type="application/json">{"units": {"cm": ["centímetro", "centímetros"], "in": ["polegada", "polegadas"], "ft": ["pé", "pés"], "mm": ["milímetro", "milímetros"], "m": ["metro", "metros"]}, "abbr": {"cm": "cm", "in": "pol", "ft": "pés", "mm": "mm", "m": "m"}, "ftIn": "{ft} pés e {in} pol", "thatIs": "Ou seja, {x}.", "enterValue": "Escreva um número acima para ver o resultado.", "invalid": "Escreva um número, como 12 ou 12,5.", "enterHeight": "Escreva a sua altura acima.", "heightSentence": "{ft} pés e {in} polegadas são {cm} centímetros ({m} metros)."}</script>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <article class="post-content">
+        <h2 id="formula">A fórmula: de cm para polegadas e ao contrário</h2>
+        <p>Uma polegada tem exatamente <strong>2,54 centímetros</strong>. É uma definição internacional, não um número arredondado, por isso a conversão é sempre exata:</p>
+        <ul>
+          <li><strong>cm para polegadas:</strong> divida por 2,54. Por exemplo, 30 cm ÷ 2,54 = 11,81 pol.</li>
+          <li><strong>Polegadas para cm:</strong> multiplique por 2,54. Por exemplo, 12 pol × 2,54 = 30,48 cm.</li>
+          <li><strong>Pés para cm:</strong> um pé tem 12 polegadas, por isso multiplique por 30,48.</li>
+        </ul>
+
+        <h2 id="altura">Converter a altura</h2>
+        <p>Nos países de língua inglesa a altura escreve-se em pés e polegadas, como 5′10″. Passe primeiro tudo para polegadas (5 × 12 + 10 = 70) e depois multiplique por 2,54: 70 × 2,54 = <strong>177,8 cm</strong>. A segunda caixa da ferramenta faz isto por si.</p>
+
+        <h2 id="tabelas">Tabelas de referência rápida</h2>
+        <div class="tool-tables">
+          <div class="tool-table-wrap">
+            <table class="tool-table">
+              <caption>Centímetros para polegadas</caption>
+              <thead><tr><th scope="col">cm</th><th scope="col">Polegadas</th></tr></thead>
+              <tbody><tr><td>1 cm</td><td>0,39 pol</td></tr><tr><td>2 cm</td><td>0,79 pol</td></tr><tr><td>2,54 cm</td><td>1 pol</td></tr><tr><td>5 cm</td><td>1,97 pol</td></tr><tr><td>10 cm</td><td>3,94 pol</td></tr><tr><td>15 cm</td><td>5,91 pol</td></tr><tr><td>20 cm</td><td>7,87 pol</td></tr><tr><td>25 cm</td><td>9,84 pol</td></tr><tr><td>30 cm</td><td>11,81 pol</td></tr><tr><td>50 cm</td><td>19,69 pol</td></tr><tr><td>100 cm</td><td>39,37 pol</td></tr><tr><td>150 cm</td><td>59,06 pol</td></tr></tbody>
+            </table>
+          </div>
+          <div class="tool-table-wrap">
+            <table class="tool-table">
+              <caption>Altura em pés e polegadas para cm</caption>
+              <thead><tr><th scope="col">Pés e polegadas</th><th scope="col">cm</th></tr></thead>
+              <tbody><tr><td>4 ft 10 in (4′10″)</td><td>147,3 cm</td></tr><tr><td>5 ft 0 in (5′0″)</td><td>152,4 cm</td></tr><tr><td>5 ft 2 in (5′2″)</td><td>157,5 cm</td></tr><tr><td>5 ft 4 in (5′4″)</td><td>162,6 cm</td></tr><tr><td>5 ft 6 in (5′6″)</td><td>167,6 cm</td></tr><tr><td>5 ft 8 in (5′8″)</td><td>172,7 cm</td></tr><tr><td>5 ft 10 in (5′10″)</td><td>177,8 cm</td></tr><tr><td>6 ft 0 in (6′0″)</td><td>182,9 cm</td></tr><tr><td>6 ft 2 in (6′2″)</td><td>188 cm</td></tr><tr><td>6 ft 4 in (6′4″)</td><td>193 cm</td></tr><tr><td>6 ft 6 in (6′6″)</td><td>198,1 cm</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="post-cta" aria-label="Precisa de uma calculadora no seu site?">
+          <h2>Precisa de uma calculadora no seu site?</h2>
+          <p>Calculadoras de orçamento, guias de tamanhos, ferramentas de marcação: crio pequenas ferramentas web como esta, com a sua marca, que lhe enviam contactos diretamente.</p>
+          <a href="../../../pt/servicos/criacao-de-sites/aplicacoes-web/" class="btn btn-primary">Ver aplicações web</a>
+        </aside>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-heading" class="text-balance">Perguntas frequentes</h2>
+      </div>
+      <div class="faq-list">
+          <details class="faq-item">
+            <summary>Como converter cm em polegadas?</summary>
+            <p>Divida o número de centímetros por 2,54. Por exemplo, 50 cm ÷ 2,54 = 19,69 polegadas.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quantos cm tem uma polegada?</summary>
+            <p>Exatamente 2,54 cm. É a definição internacional da polegada.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quantos cm são 5 pés e 10 polegadas?</summary>
+            <p>177,8 cm. 5 pés e 10 polegadas são 70 polegadas, e 70 × 2,54 = 177,8.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quantas polegadas tem um pé?</summary>
+            <p>Doze. Um pé tem 12 polegadas, ou 30,48 cm.</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p>Samama Tahir</p>
+        <p style="margin-top: 0.5rem;">Programador Web Full-Stack &amp; Especialista em Crescimento Digital</p>
+        <p style="margin-top: 0.5rem;">Porto, Portugal</p>
+      </div>
+      <div>
+        <p class="footer-heading">Navegação</p>
+        <div class="footer-links">
+          <a href="../../../pt/">Início</a>
+          <a href="../../../pt/servicos/">Serviços</a>
+          <a href="../../../pt/sobre/">Sobre</a>
+          <a href="../../../pt/portefolio/">Portefólio</a>
+          <a href="../../../pt/produtos/">Produtos</a>
+          <a href="../../../pt/ferramentas/">Ferramentas</a>
+          <a href="../../../pt/faq/">FAQ</a>
+          <a href="../../../pt/blog/">Blog</a>
+          <a href="../../../" hreflang="en" lang="en">English</a>
+        </div>
+      </div>
+      <div class="footer-services">
+        <p class="footer-heading">Desenvolvimento Web</p>
+        <div class="footer-links">
+          <a href="../../../pt/servicos/criacao-de-sites/">Desenvolvimento Web</a>
+          <a href="../../../pt/servicos/criacao-de-sites/programador-shopify/">Programador Shopify</a>
+          <a href="../../../pt/servicos/criacao-de-sites/wordpress/">Sites WordPress</a>
+          <a href="../../../pt/servicos/criacao-de-sites/wordpress/contratar/">Contratar Programador WordPress</a>
+          <a href="../../../pt/servicos/criacao-de-sites/criar-loja-online/">Criar Loja Online</a>
+          <a href="../../../pt/servicos/criacao-de-sites/aplicacoes-web/">Aplicações Web</a>
+          <a href="../../../pt/criacao-de-sites-porto/">Criação de Sites no Porto</a>
+          <a href="../../../pt/criacao-de-sites-vila-nova-de-gaia/">Criação de Sites em Gaia</a>
+        </div>
+      </div>
+      <div class="footer-services">
+        <p class="footer-heading">Marketing e Automação</p>
+        <div class="footer-links">
+          <a href="../../../pt/servicos/marketing-digital/">SEO Local e Marketing</a>
+          <a href="../../../pt/servicos/marketing-digital/consultor-seo/">Consultor SEO</a>
+          <a href="../../../pt/servicos/marketing-digital/google-meu-negocio/">Google Meu Negócio</a>
+          <a href="../../../pt/servicos/marketing-digital/google-ads/">Google Ads</a>
+          <a href="../../../pt/servicos/marketing-digital/anuncios-facebook-instagram/">Anúncios Facebook e Instagram</a>
+          <a href="../../../pt/servicos/marketing-digital/ga4-analytics/">GA4 e Analítica</a>
+          <a href="../../../pt/servicos/automacao-ia/">IA e Automação</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Contacto</p>
+        <div class="footer-links">
+          <a href="mailto:hello@samamatahir.com">hello@samamatahir.com</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Redes Sociais</p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/samama-tahir" target="_blank" rel="noopener noreferrer me">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Samama Tahir. Todos os direitos reservados.</span>
+      <nav class="footer-legal" aria-label="Informação legal">
+        <a href="../../../pt/privacidade/" data-privacy-link>Política de privacidade</a>
+        <button type="button" data-cookie-settings>Definições de cookies</button>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../js/main.min.js?v=20261014d" defer></script>
+<script src="../../../js/tools/length-converter.js?v=20261209a" defer></script>
+</body>
+</html>

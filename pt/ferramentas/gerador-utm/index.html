@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Consent Mode v2: analytics stays off until the visitor accepts in the
+     cookie banner (main.js). A saved choice is applied before the tag loads.
+     gtag.js itself is only fetched after the first scroll, tap or key press,
+     or when the visitor accepts, so it never competes with the first paint. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  var stConsent = null;
+  try { stConsent = localStorage.getItem('st-consent'); } catch (e) {}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: stConsent === 'granted' ? 'granted' : 'denied'
+  });
+  gtag('js', new Date());
+  gtag('config', 'G-YJFSYZGMZ0');
+  (function () {
+    var loaded = false;
+    var events = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    window.stLoadGtag = function () {
+      if (loaded) return;
+      loaded = true;
+      events.forEach(function (e) { removeEventListener(e, window.stLoadGtag, true); });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-YJFSYZGMZ0';
+      document.head.appendChild(s);
+    };
+    events.forEach(function (e) { addEventListener(e, window.stLoadGtag, { capture: true, passive: true }); });
+  })();
+</script>
+<meta name="google-site-verification" content="oLhvVviP_3qNn2b8NzwVnnxUHcvkgvL6s7S6BkeYgJ4" />
+<title>Gerador de UTM: Crie Links de Campanha para o GA4</title>
+<meta name="description" content="Gerador de UTM grátis. Acrescente utm_source, utm_medium e utm_campaign a qualquer link, veja o URL final na hora e copie-o. Para GA4 e Meta Ads." />
+<link rel="canonical" href="https://samamatahir.com/pt/ferramentas/gerador-utm/" />
+<link rel="alternate" hreflang="en" href="https://samamatahir.com/tools/utm-builder/" />
+<link rel="alternate" hreflang="pt-PT" href="https://samamatahir.com/pt/ferramentas/gerador-utm/" />
+<link rel="alternate" hreflang="x-default" href="https://samamatahir.com/tools/utm-builder/" />
+<link rel="icon" type="image/svg+xml" href="../../../icons/favicon.svg" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0b3b2a" />
+
+<meta property="og:title" content="Gerador de UTM: Crie Links de Campanha para o GA4" />
+<meta property="og:description" content="Gerador de UTM grátis. Acrescente utm_source, utm_medium e utm_campaign a qualquer link, veja o URL final na hora e copie-o. Para GA4 e Meta Ads." />
+<meta property="og:url" content="https://samamatahir.com/pt/ferramentas/gerador-utm/" />
+<meta property="og:site_name" content="Samama Tahir" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_PT" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:image" content="https://samamatahir.com/images/samama-tahir-web-developer-porto-og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Samama Tahir, programador web freelance no Porto" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Gerador de UTM: Crie Links de Campanha para o GA4" />
+<meta name="twitter:description" content="Gerador de UTM grátis. Acrescente utm_source, utm_medium e utm_campaign a qualquer link, veja o URL final na hora e copie-o. Para GA4 e Meta Ads." />
+<meta name="twitter:image" content="https://samamatahir.com/images/samama-tahir-web-developer-porto-og.jpg" />
+<meta name="twitter:image:alt" content="Samama Tahir, programador web freelance no Porto" />
+
+<link rel="preload" href="../../../fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+<link rel="stylesheet" href="../../../css/styles.min.css?v=20261209a" />
+<link rel="stylesheet" href="../../../css/responsive.min.css?v=20261209a" />
+<link rel="stylesheet" href="../../../css/tools.css?v=20261209a" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://samamatahir.com/pt/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ferramentas",
+      "item": "https://samamatahir.com/pt/ferramentas/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Gerador de UTM",
+      "item": "https://samamatahir.com/pt/ferramentas/gerador-utm/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Gerador de UTM",
+  "url": "https://samamatahir.com/pt/ferramentas/gerador-utm/",
+  "description": "Gerador de UTM grátis. Acrescente utm_source, utm_medium e utm_campaign a qualquer link, veja o URL final na hora e copie-o. Para GA4 e Meta Ads.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "pt-PT",
+  "author": {
+    "@id": "https://samamatahir.com/#person"
+  },
+  "publisher": {
+    "@id": "https://samamatahir.com/#business"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é um gerador de UTM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uma ferramenta que acrescenta parâmetros UTM (utm_source, utm_medium, utm_campaign e outros) a um link, para que ferramentas como o GA4 mostrem de que campanha veio cada visita."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que parâmetros UTM são obrigatórios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use utm_source, utm_medium e utm_campaign em todos os links. utm_id, utm_term e utm_content são opcionais."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os parâmetros UTM distinguem maiúsculas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O GA4 trata \"Facebook\" e \"facebook\" como valores diferentes, por isso use sempre minúsculas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Devo usar UTM em links internos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Um link com UTM dentro do seu próprio site inicia uma nova sessão e substitui a origem real da visita, o que estraga os relatórios."
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">Saltar para o conteúdo</a>
+
+<header class="site-header" id="site-header">
+  <div class="container">
+    <a href="../../../pt/" class="logo">
+      <span class="logo-mark" aria-hidden="true">ST</span>
+      <span class="logo-name">Samama <span class="accent">Tahir</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Principal">
+      <ul>
+        <li class="nav-dropdown">
+          <a href="../../../pt/servicos/">
+            <span class="nav-star" aria-hidden="true">✦</span>Serviços
+            <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown-menu nav-mega">
+            <li class="nav-mega-col">
+              <a href="../../../pt/servicos/criacao-de-sites/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-green);"></span>Desenvolvimento Web</a>
+              <ul class="nav-mega-sub">
+                <li><a href="../../../pt/servicos/criacao-de-sites/programador-shopify/">Programador Shopify</a></li>
+                <li><a href="../../../pt/servicos/criacao-de-sites/wordpress/">Sites WordPress</a></li>
+                <li><a href="../../../pt/servicos/criacao-de-sites/criar-loja-online/">Criar Loja Online</a></li>
+                <li><a href="../../../pt/servicos/criacao-de-sites/aplicacoes-web/">Aplicações Web</a></li>
+                <li><a href="../../../pt/criacao-de-sites-porto/">Criação de Sites no Porto</a></li>
+                <li><a href="../../../pt/criacao-de-sites-vila-nova-de-gaia/">Criação de Sites em Gaia</a></li>
+              </ul>
+            </li>
+            <li class="nav-mega-col">
+              <a href="../../../pt/servicos/marketing-digital/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-yellow);"></span>Marketing</a>
+              <ul class="nav-mega-sub">
+                <li><a href="../../../pt/servicos/marketing-digital/consultor-seo/">Consultor SEO</a></li>
+                <li><a href="../../../pt/servicos/marketing-digital/google-meu-negocio/">Google Meu Negócio</a></li>
+                <li><a href="../../../pt/servicos/marketing-digital/google-ads/">Google Ads</a></li>
+                <li><a href="../../../pt/servicos/marketing-digital/anuncios-facebook-instagram/">Anúncios Facebook e Instagram</a></li>
+                <li><a href="../../../pt/servicos/marketing-digital/ga4-analytics/">GA4 e Analítica</a></li>
+              </ul>
+              <a href="../../../pt/servicos/automacao-ia/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-red);"></span>IA e Automação</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="../../../pt/sobre/">Sobre</a></li>
+        <li><a href="../../../pt/portefolio/">Portefólio</a></li>
+        <li><a href="../../../pt/produtos/">Produtos</a></li>
+        <li><a href="../../../pt/ferramentas/" aria-current="page">Ferramentas</a></li>
+        <li><a href="../../../pt/faq/">FAQ</a></li>
+        <li><a href="../../../pt/blog/">Blog</a></li>
+        <li><a href="../../../pt/contacto/">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div style="display: flex; align-items: center; gap: 0.75rem;">
+      <div class="lang-switch">
+        <a href="../../../tools/utm-builder/" hreflang="en">EN</a>
+        <span class="is-active" aria-current="page">PT</span>
+      </div>
+
+      <a href="../../../pt/contacto/" class="btn btn-primary header-cta">Vamos falar</a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Alternar menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Móvel">
+    <ul>
+      <li class="mobile-nav-services">
+        <a href="../../../pt/servicos/"><span class="nav-star" aria-hidden="true">✦</span>Serviços</a>
+        <ul class="mobile-nav-submenu nav-mega">
+          <li class="nav-mega-col">
+            <a href="../../../pt/servicos/criacao-de-sites/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-green);"></span>Desenvolvimento Web</a>
+            <ul class="nav-mega-sub">
+              <li><a href="../../../pt/servicos/criacao-de-sites/programador-shopify/">Programador Shopify</a></li>
+              <li><a href="../../../pt/servicos/criacao-de-sites/wordpress/">Sites WordPress</a></li>
+              <li><a href="../../../pt/servicos/criacao-de-sites/criar-loja-online/">Criar Loja Online</a></li>
+              <li><a href="../../../pt/servicos/criacao-de-sites/aplicacoes-web/">Aplicações Web</a></li>
+              <li><a href="../../../pt/criacao-de-sites-porto/">Criação de Sites no Porto</a></li>
+              <li><a href="../../../pt/criacao-de-sites-vila-nova-de-gaia/">Criação de Sites em Gaia</a></li>
+            </ul>
+          </li>
+          <li class="nav-mega-col">
+            <a href="../../../pt/servicos/marketing-digital/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-yellow);"></span>Marketing</a>
+            <ul class="nav-mega-sub">
+              <li><a href="../../../pt/servicos/marketing-digital/consultor-seo/">Consultor SEO</a></li>
+              <li><a href="../../../pt/servicos/marketing-digital/google-meu-negocio/">Google Meu Negócio</a></li>
+              <li><a href="../../../pt/servicos/marketing-digital/google-ads/">Google Ads</a></li>
+              <li><a href="../../../pt/servicos/marketing-digital/anuncios-facebook-instagram/">Anúncios Facebook e Instagram</a></li>
+              <li><a href="../../../pt/servicos/marketing-digital/ga4-analytics/">GA4 e Analítica</a></li>
+            </ul>
+            <a href="../../../pt/servicos/automacao-ia/" class="nav-mega-hub"><span class="nav-dot" style="background-color: var(--color-red);"></span>IA e Automação</a>
+          </li>
+        </ul>
+      </li>
+      <li><a href="../../../pt/sobre/">Sobre</a></li>
+      <li><a href="../../../pt/portefolio/">Portefólio</a></li>
+      <li><a href="../../../pt/produtos/">Produtos</a></li>
+      <li><a href="../../../pt/ferramentas/" aria-current="page">Ferramentas</a></li>
+      <li><a href="../../../pt/faq/">FAQ</a></li>
+      <li><a href="../../../pt/blog/">Blog</a></li>
+      <li><a href="../../../pt/contacto/">Contacto</a></li>
+      <li><a href="../../../pt/contacto/" class="btn btn-primary btn-block">Vamos falar</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <nav class="breadcrumbs" aria-label="Navegação estrutural">
+    <div class="container">
+      <a href="../../../pt/" class="breadcrumb-home">
+        <svg class="breadcrumb-home-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg>
+        Início
+      </a>
+      <svg class="breadcrumb-sep" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <a href="../../../pt/ferramentas/">Ferramentas</a>
+      <svg class="breadcrumb-sep" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <span class="breadcrumb-current" aria-current="page">Gerador de UTM</span>
+    </div>
+  </nav>
+
+  <!-- Intro -->
+  <section class="section section--dark page-intro">
+    <div class="container">
+      <span class="hero-badge">GA4 e Analítica</span>
+      <h1 class="text-balance">Gerador de UTM: crie links de campanha para o GA4</h1>
+      <p style="font-size: 1.15rem; margin-top: var(--space-3); max-width: 46rem;">Acrescente parâmetros UTM a qualquer link para o GA4 mostrar exatamente que publicação, email ou anúncio trouxe cada visita.</p>
+    </div>
+  </section>
+
+  <!-- Tool -->
+  <section class="section" aria-label="Gerador de UTM">
+    <div class="container">
+      <div class="tool-panel">
+        <form id="utm-tool" class="tool-form" novalidate>
+          <div class="form-field">
+            <label for="utm-url">URL do site <span class="form-optional">(obrigatório)</span></label>
+            <input type="text" id="utm-url" inputmode="url" autocomplete="off" placeholder="https://example.com/page/" required aria-describedby="utm-url-hint" />
+            <p id="utm-url-hint" class="tool-hint">A página onde as pessoas chegam. Os parâmetros que já existam são mantidos.</p>
+          </div>
+          <div class="tool-row tool-row--3">
+            <div class="form-field">
+              <label for="utm-source">utm_source <span class="form-optional">(obrigatório)</span></label>
+              <input type="text" id="utm-source" list="utm-source-list" autocomplete="off" required aria-describedby="utm-source-hint" />
+              <p id="utm-source-hint" class="tool-hint">De onde vem o tráfego, ex.: facebook, newsletter</p>
+            </div>
+            <div class="form-field">
+              <label for="utm-medium">utm_medium <span class="form-optional">(obrigatório)</span></label>
+              <input type="text" id="utm-medium" list="utm-medium-list" autocomplete="off" required aria-describedby="utm-medium-hint" />
+              <p id="utm-medium-hint" class="tool-hint">O tipo de canal, ex.: email, paid_social, cpc</p>
+            </div>
+            <div class="form-field">
+              <label for="utm-campaign">utm_campaign <span class="form-optional">(obrigatório)</span></label>
+              <input type="text" id="utm-campaign" autocomplete="off" required aria-describedby="utm-campaign-hint" />
+              <p id="utm-campaign-hint" class="tool-hint">O nome da campanha, ex.: saldos-primavera-2027</p>
+            </div>
+          </div>
+          <div class="tool-row tool-row--3">
+            <div class="form-field">
+              <label for="utm-id">utm_id <span class="form-optional">(opcional)</span></label>
+              <input type="text" id="utm-id" autocomplete="off" />
+            </div>
+            <div class="form-field">
+              <label for="utm-term">utm_term <span class="form-optional">(opcional)</span></label>
+              <input type="text" id="utm-term" autocomplete="off" />
+            </div>
+            <div class="form-field">
+              <label for="utm-content">utm_content <span class="form-optional">(opcional)</span></label>
+              <input type="text" id="utm-content" autocomplete="off" />
+            </div>
+          </div>
+          <label class="tool-checkbox"><input type="checkbox" id="utm-clean" checked /> <span>Usar minúsculas e trocar espaços por hífenes (recomendado)</span></label>
+          <datalist id="utm-source-list"><option value="google"><option value="facebook"><option value="instagram"><option value="linkedin"><option value="tiktok"><option value="newsletter"><option value="whatsapp"><option value="qr-code"></datalist>
+          <datalist id="utm-medium-list"><option value="cpc"><option value="paid_social"><option value="social"><option value="email"><option value="referral"><option value="display"><option value="print"><option value="affiliate"></datalist>
+          <div class="form-field">
+            <label for="utm-output">O seu URL de campanha</label>
+            <textarea id="utm-output" class="tool-output" rows="3" readonly aria-describedby="utm-message"></textarea>
+            <p id="utm-message" class="tool-status" role="status" aria-live="polite"></p>
+          </div>
+          <div class="tool-actions">
+            <button type="button" id="utm-copy" class="btn btn-primary" disabled>Copiar URL</button>
+            <button type="reset" id="utm-reset" class="btn btn-secondary">Limpar</button>
+            <span id="utm-copy-status" class="tool-status is-good" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+      <script id="tool-i18n" type="application/json">{"labelUrl": "URL do site", "badUrl": "Escreva um endereço completo, como https://exemplo.pt/pagina/", "missing": "Ainda falta: {fields}", "ready": "O seu link está pronto a copiar.", "caseWarning": "Pronto, mas alguns valores têm maiúsculas ou espaços. O GA4 vai tratá-los como diferentes da versão em minúsculas.", "copied": "Copiado", "copyFailed": "Não foi possível copiar. Selecione o URL e copie-o manualmente."}</script>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <article class="post-content">
+        <h2 id="o-que-sao-utm">O que são parâmetros UTM?</h2>
+        <p>Os parâmetros UTM são etiquetas que acrescenta ao fim de um link. Quando alguém clica, o GA4 lê as etiquetas e regista exatamente de onde veio a visita. Sem elas, um clique na sua newsletter ou numa story do Instagram aparece muitas vezes como "direto" ou "referência", e não consegue saber que campanha resultou.</p>
+        <div class="tool-table-wrap">
+          <table class="tool-table">
+            <caption>Os parâmetros UTM e o que significam</caption>
+            <thead><tr><th scope="col">Parâmetro</th><th scope="col">O que indica</th><th scope="col">Exemplo</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">utm_source</th><td>De onde veio a visita</td><td>facebook, newsletter</td></tr>
+              <tr><th scope="row">utm_medium</th><td>O tipo de canal</td><td>paid_social, email, cpc</td></tr>
+              <tr><th scope="row">utm_campaign</th><td>A campanha ou promoção</td><td>saldos-primavera-2027</td></tr>
+              <tr><th scope="row">utm_id</th><td>Um ID de campanha, útil para importar custos</td><td>sp27</td></tr>
+              <tr><th scope="row">utm_term</th><td>A palavra-chave ou o público</td><td>criacao-sites-porto</td></tr>
+              <tr><th scope="row">utm_content</th><td>Que anúncio ou link foi clicado</td><td>anuncio-video, link-rodape</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="regras-de-nomes">Regras de nomes para relatórios limpos</h2>
+        <ul>
+          <li><strong>Use sempre minúsculas.</strong> O GA4 trata "Facebook" e "facebook" como duas origens diferentes.</li>
+          <li><strong>Use hífenes, não espaços.</strong> Os espaços passam a <code>%20</code> e é fácil enganar-se.</li>
+          <li><strong>Escolha um nome por canal e mantenha-o.</strong> Escreva a lista e partilhe-a com quem cria os links.</li>
+          <li><strong>Use os meios padrão do GA4</strong>, como <code>email</code>, <code>cpc</code>, <code>paid_social</code> e <code>referral</code>, para que as visitas caiam no grupo de canais certo.</li>
+        </ul>
+
+        <h2 id="quando-nao-usar">Quando não usar links UTM</h2>
+        <ul>
+          <li><strong>Em links dentro do seu próprio site.</strong> Iniciam uma nova sessão e apagam a origem verdadeira.</li>
+          <li><strong>No Google Ads</strong> com a etiquetagem automática ligada. O <code>gclid</code> já envia dados mais completos.</li>
+        </ul>
+
+        <h2 id="onde-ver">Onde ver os resultados no GA4</h2>
+        <p>Abra <strong>Relatórios › Aquisição › Aquisição de tráfego</strong> e mude a dimensão para <em>Origem/meio da sessão</em> ou <em>Campanha da sessão</em>. Os links novos aparecem em menos de um dia.</p>
+
+        <aside class="post-cta" aria-label="Não tem a certeza de que a sua analítica está certa?">
+          <h2>Não tem a certeza de que a sua analítica está certa?</h2>
+          <p>Configuro o GA4 e o Tag Manager com nomes de campanha limpos, eventos-chave e modo de consentimento, e testo que todos os números batem certo.</p>
+          <a href="../../../pt/servicos/marketing-digital/ga4-analytics/" class="btn btn-primary">Ver configuração GA4</a>
+        </aside>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-heading" class="text-balance">Perguntas frequentes</h2>
+      </div>
+      <div class="faq-list">
+          <details class="faq-item">
+            <summary>O que é um gerador de UTM?</summary>
+            <p>Uma ferramenta que acrescenta parâmetros UTM (utm_source, utm_medium, utm_campaign e outros) a um link, para que ferramentas como o GA4 mostrem de que campanha veio cada visita.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Que parâmetros UTM são obrigatórios?</summary>
+            <p>Use utm_source, utm_medium e utm_campaign em todos os links. utm_id, utm_term e utm_content são opcionais.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Os parâmetros UTM distinguem maiúsculas?</summary>
+            <p>Sim. O GA4 trata "Facebook" e "facebook" como valores diferentes, por isso use sempre minúsculas.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Devo usar UTM em links internos?</summary>
+            <p>Não. Um link com UTM dentro do seu próprio site inicia uma nova sessão e substitui a origem real da visita, o que estraga os relatórios.</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p>Samama Tahir</p>
+        <p style="margin-top: 0.5rem;">Programador Web Full-Stack &amp; Especialista em Crescimento Digital</p>
+        <p style="margin-top: 0.5rem;">Porto, Portugal</p>
+      </div>
+      <div>
+        <p class="footer-heading">Navegação</p>
+        <div class="footer-links">
+          <a href="../../../pt/">Início</a>
+          <a href="../../../pt/servicos/">Serviços</a>
+          <a href="../../../pt/sobre/">Sobre</a>
+          <a href="../../../pt/portefolio/">Portefólio</a>
+          <a href="../../../pt/produtos/">Produtos</a>
+          <a href="../../../pt/ferramentas/">Ferramentas</a>
+          <a href="../../../pt/faq/">FAQ</a>
+          <a href="../../../pt/blog/">Blog</a>
+          <a href="../../../" hreflang="en" lang="en">English</a>
+        </div>
+      </div>
+      <div class="footer-services">
+        <p class="footer-heading">Desenvolvimento Web</p>
+        <div class="footer-links">
+          <a href="../../../pt/servicos/criacao-de-sites/">Desenvolvimento Web</a>
+          <a href="../../../pt/servicos/criacao-de-sites/programador-shopify/">Programador Shopify</a>
+          <a href="../../../pt/servicos/criacao-de-sites/wordpress/">Sites WordPress</a>
+          <a href="../../../pt/servicos/criacao-de-sites/wordpress/contratar/">Contratar Programador WordPress</a>
+          <a href="../../../pt/servicos/criacao-de-sites/criar-loja-online/">Criar Loja Online</a>
+          <a href="../../../pt/servicos/criacao-de-sites/aplicacoes-web/">Aplicações Web</a>
+          <a href="../../../pt/criacao-de-sites-porto/">Criação de Sites no Porto</a>
+          <a href="../../../pt/criacao-de-sites-vila-nova-de-gaia/">Criação de Sites em Gaia</a>
+        </div>
+      </div>
+      <div class="footer-services">
+        <p class="footer-heading">Marketing e Automação</p>
+        <div class="footer-links">
+          <a href="../../../pt/servicos/marketing-digital/">SEO Local e Marketing</a>
+          <a href="../../../pt/servicos/marketing-digital/consultor-seo/">Consultor SEO</a>
+          <a href="../../../pt/servicos/marketing-digital/google-meu-negocio/">Google Meu Negócio</a>
+          <a href="../../../pt/servicos/marketing-digital/google-ads/">Google Ads</a>
+          <a href="../../../pt/servicos/marketing-digital/anuncios-facebook-instagram/">Anúncios Facebook e Instagram</a>
+          <a href="../../../pt/servicos/marketing-digital/ga4-analytics/">GA4 e Analítica</a>
+          <a href="../../../pt/servicos/automacao-ia/">IA e Automação</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Contacto</p>
+        <div class="footer-links">
+          <a href="mailto:hello@samamatahir.com">hello@samamatahir.com</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Redes Sociais</p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/samama-tahir" target="_blank" rel="noopener noreferrer me">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Samama Tahir. Todos os direitos reservados.</span>
+      <nav class="footer-legal" aria-label="Informação legal">
+        <a href="../../../pt/privacidade/" data-privacy-link>Política de privacidade</a>
+        <button type="button" data-cookie-settings>Definições de cookies</button>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../js/main.min.js?v=20261014d" defer></script>
+<script src="../../../js/tools/utm-builder.js?v=20261209a" defer></script>
+</body>
+</html>
