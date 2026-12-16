@@ -13,9 +13,8 @@ import argparse
 import datetime
 import json
 import os
+import subprocess
 import sys
-import urllib.error
-import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -26,14 +25,15 @@ NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 
 
 def request(url, data=None):
-    headers = {"User-Agent": "indexnow-script/1.0"}
+    # curl uses the system certificates; python.org's Python on macOS has none by default.
+    cmd = ["curl", "-sS", "--max-time", "30", "-w", "\n%{http_code}", url]
     if data is not None:
-        headers["Content-Type"] = "application/json; charset=utf-8"
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as r:
-            return r.status, r.read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        return e.code, e.read().decode("utf-8", "replace")
+        cmd += ["-H", "Content-Type: application/json; charset=utf-8", "--data-binary", "@-"]
+    r = subprocess.run(cmd, input=data, capture_output=True)
+    if r.returncode:
+        sys.exit("curl failed: " + r.stderr.decode("utf-8", "replace").strip())
+    body, status = r.stdout.decode("utf-8", "replace").rsplit("\n", 1)
+    return int(status), body
 
 
 def main():
