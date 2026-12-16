@@ -132,6 +132,10 @@ Portuguese pages use Portuguese slugs: `/pt/servicos/`, `/pt/servicos/criacao-de
 
 Two posts are rewrites of the old WordPress tutorials that were still indexed (Shopify customer accounts, the multi-level WordPress menu); the old URLs 301 to them in `.htaccess`, and `/our-blog/` and `/feed/` now point to the blog.
 
+### IndexNow (December 2026)
+
+`scripts/indexnow.py` tells Bing, Yandex and other IndexNow search engines which pages changed (Google doesn't use it). After a push is live, run `python3 scripts/indexnow.py` to send the pages with today's date in `sitemap.xml`; use `--since`, `--all` or a list of URLs for others, and `--dry-run` to check first. The 32-character `.txt` file in the root is the IndexNow key. It is public on purpose; don't delete or rename it.
+
 ### Products (October 2026)
 
 `/products/` (EN) and `/pt/produtos/` (PT) are a hub for plugins and tools built from client work, linked from the main menu (after Work / Portefólio), the mobile menu and the "Navigate" footer column on every page. Each product has a landing page and a docs page under its own folder:
@@ -259,7 +263,7 @@ Components that come in color variants use a modifier class that sets a local cu
 
 ## Content rules (carried over into any future pages)
 
-- Voice (since December 2026): "I" is Samama, the founder and the client's direct contact; "we" is Samama and his engineering team at Metafoid, who build the work. Don't describe him as a solo freelancer or "digital growth specialist". Pages written before the change (about, local and service sub-pages, blog) may still use the older solo-freelancer wording.
+- Voice (since December 2026): "I" is Samama, the founder and the client's direct contact; "we" is Samama and his engineering team at Metafoid, who build the work. Don't describe him as a solo freelancer or "digital growth specialist". All pages were updated on 17 December 2026. "Freelance" stays only where a page answers people searching for it ("If you're looking for a freelance..., you get the same direct contact here"), in general hiring advice on the blog, in client reviews and in Upwork links.
 - The site refers to him as **"Samama Tahir"** / **"Samama"** throughout its own copy, not "Sam" — except inside real, verbatim client review quotes (see Reviews section below), which are never edited.
 - No invented clients, testimonials, awards, certifications, revenue figures, or rankings. The only written testimonials on the site are the real Fiverr and Upwork reviews in the home page Reviews section.
 - No guaranteed-ranking or guaranteed-results claims.
