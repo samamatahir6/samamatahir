@@ -1,18 +1,20 @@
 # Samama Tahir
 
-> Samama Tahir is a full-stack web developer and digital growth specialist based in Porto, Portugal, with 8+ years of experience. Work covers WordPress and Shopify websites, custom web applications and plugins, SEO, paid ads and AI automation for small and medium businesses in Porto, Vila Nova de Gaia, across Portugal and internationally (online).
+> Samama Tahir is a web developer in Porto, Portugal, and the founder and CEO of Metafoid (https://metafoid.com/), which he founded in 2021. He leads an engineering team for brands and agencies that builds custom software, AI agents and workflow automation, along with WordPress and Shopify websites, SEO, paid ads and tracking. He has 8+ years of experience, and he and his team have worked on 1,000+ website projects. Clients are in Porto, Vila Nova de Gaia, across Portugal, and online in the UK and the US.
+
+Clients talk to Samama directly, from the first call to launch; the Metafoid engineers build the work with him. Agencies can use the team under their own brand (white label, NDA, trial task of up to 5 hours): https://metafoid.com/white-label-development/
 
 The site is available in English (root) and European Portuguese (/pt/).
 
 ## Services
 
-- [All services](https://samamatahir.com/services/)
+- [All services](https://samamatahir.com/services/): custom software and websites, AI agents and workflow automation, and marketing, SEO and tracking, with the problems each one solves.
 - [Web Development](https://samamatahir.com/services/web-development/): web design in Portugal. WordPress and Shopify development, custom web applications, e-commerce and API integrations.
   - [Shopify Developer](https://samamatahir.com/services/web-development/shopify-developer/): custom Shopify 2.0 themes, migrations from 1.0 themes to Online Store 2.0, custom sections in Liquid and JavaScript, app integrations and store speed.
   - [WordPress Developer](https://samamatahir.com/services/web-development/wordpress-developer/): custom themes and plugins, page builders, WooCommerce, speed, WordPress SEO and maintenance.
   - [Hire a WordPress Developer](https://samamatahir.com/services/web-development/wordpress-developer/hire/): how hiring works, for UK and US clients.
   - [Online Stores](https://samamatahir.com/services/web-development/online-store/): ecommerce website development on Shopify and WooCommerce.
-  - [Custom Web Apps](https://samamatahir.com/services/web-development/custom-web-apps/): React or Vue frontends, Laravel, CodeIgniter or Node.js backends, dashboards and API integrations.
+  - [Custom Software and Web Apps](https://samamatahir.com/services/web-development/custom-web-apps/): web apps, dashboards, portals, internal tools and API integrations. React or Vue frontends, Laravel, CodeIgniter or Node.js backends, MySQL or PostgreSQL, and OpenAI or Claude APIs when a project needs AI. The client owns the code.
   - [Web Developer in Porto](https://samamatahir.com/web-developer-porto/): for local and English-speaking businesses in Porto.
 - [Marketing](https://samamatahir.com/services/marketing/): local SEO, Google Business Profile, Google Ads, Meta Ads, analytics and tracking, conversion optimization.
   - [Local SEO Services](https://samamatahir.com/services/marketing/local-seo/): Google Business Profile, citations, location pages, reviews and tracking for small businesses.
@@ -21,7 +23,7 @@ The site is available in English (root) and European Portuguese (/pt/).
   - [Google Ads](https://samamatahir.com/services/marketing/google-ads/): campaign setup and management with conversion tracking.
   - [Meta Ads](https://samamatahir.com/services/marketing/meta-ads/): Facebook and Instagram ads with pixel and Conversions API.
   - [GA4 and Analytics](https://samamatahir.com/services/marketing/ga4-analytics/): GA4 and Google Tag Manager setup, consent mode, ecommerce events.
-- [AI & Automation](https://samamatahir.com/services/ai-automation/): AI chatbots and automated replies, workflow and business process automation, AI-powered reports, API integrations.
+- [AI & Automation](https://samamatahir.com/services/ai-automation/): AI agents and chatbots, AI search over your own documents (RAG), workflow and business process automation, leads sorted into the CRM, automatic reports by email, Slack or WhatsApp.
 
 Pricing is not listed on the site. Every project gets a written fixed quote after a free 20-minute call.
 
@@ -70,6 +72,7 @@ All tools run in the browser; nothing typed is sent or stored.
 ## Profiles
 
 - LinkedIn: https://www.linkedin.com/in/samama-tahir
+- Metafoid (company): https://metafoid.com/
 - Upwork: https://www.upwork.com/freelancers/samamatahir
 - Fiverr: https://www.fiverr.com/kingdom_designr
 - YouTube: https://www.youtube.com/@samitahir1456
@@ -77,6 +80,7 @@ All tools run in the browser; nothing typed is sent or stored.
 ## Portuguese
 
 - [Página inicial em português](https://samamatahir.com/pt/)
+- [Serviços](https://samamatahir.com/pt/servicos/)
 - [Sobre mim](https://samamatahir.com/pt/sobre/)
 - [Portefólio](https://samamatahir.com/pt/portefolio/)
 - [Produtos](https://samamatahir.com/pt/produtos/)
@@ -92,7 +96,7 @@ All tools run in the browser; nothing typed is sent or stored.
 - [Criação de sites WordPress](https://samamatahir.com/pt/servicos/criacao-de-sites/wordpress/)
 - [Contratar programador WordPress](https://samamatahir.com/pt/servicos/criacao-de-sites/wordpress/contratar/)
 - [Criar loja online](https://samamatahir.com/pt/servicos/criacao-de-sites/criar-loja-online/)
-- [Aplicações web e software à medida](https://samamatahir.com/pt/servicos/criacao-de-sites/aplicacoes-web/)
+- [Software à medida e aplicações web](https://samamatahir.com/pt/servicos/criacao-de-sites/aplicacoes-web/)
 - [Criação de sites no Porto](https://samamatahir.com/pt/criacao-de-sites-porto/)
 - [Criação de sites em Vila Nova de Gaia](https://samamatahir.com/pt/criacao-de-sites-vila-nova-de-gaia/)
 - [SEO local e marketing digital](https://samamatahir.com/pt/servicos/marketing-digital/)

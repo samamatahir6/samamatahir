@@ -2,7 +2,7 @@
 
 Plain HTML5 + CSS3 + vanilla JavaScript. No frameworks and no dependencies. The only build step is minifying the CSS and JS (see "Cache busting").
 
-This is a **personal brand** site for Samama Tahir, full-stack web developer and digital growth specialist. The `marketing.samamatahir.com` subdomain (the former Sami Marketing Digital sub-brand, repo `samamatahir6/Marketing`) was retired in October 2026: it now 301-redirects to `/pt/servicos/marketing-digital/` (and `/en/` to `/services/marketing/`) on this site. Mentions of it below are historical. Voice here is first-person throughout ("I build", "I help"), never agency language.
+This is a **personal brand** site for Samama Tahir, web developer in Porto and founder and CEO of Metafoid (engineering team for brands and agencies: custom software, AI agents, workflow automation). Positioning was updated in December 2026 to match his LinkedIn. The `marketing.samamatahir.com` subdomain (the former Sami Marketing Digital sub-brand, repo `samamatahir6/Marketing`) was retired in October 2026: it now 301-redirects to `/pt/servicos/marketing-digital/` (and `/en/` to `/services/marketing/`) on this site. Mentions of it below are historical. Voice: "I" is Samama, the founder; "we" is Samama and his engineering team at Metafoid (see Content rules).
 
 ## Run it locally
 
@@ -259,11 +259,11 @@ Components that come in color variants use a modifier class that sets a local cu
 
 ## Content rules (carried over into any future pages)
 
-- First-person voice only ("I", "my"), never "we" / "our team" / agency language.
+- Voice (since December 2026): "I" is Samama, the founder and the client's direct contact; "we" is Samama and his engineering team at Metafoid, who build the work. Don't describe him as a solo freelancer or "digital growth specialist". Pages written before the change (about, local and service sub-pages, blog) may still use the older solo-freelancer wording.
 - The site refers to him as **"Samama Tahir"** / **"Samama"** throughout its own copy, not "Sam" — except inside real, verbatim client review quotes (see Reviews section below), which are never edited.
 - No invented clients, testimonials, awards, certifications, revenue figures, or rankings. The only written testimonials on the site are the real Fiverr and Upwork reviews in the home page Reviews section.
 - No guaranteed-ranking or guaranteed-results claims.
-- Only the real facts provided: 8+ years of experience, the tech/skill list, Porto/Portugal location, real photo, real contact details.
+- Only the real facts provided: 8+ years of experience, Metafoid founded in 2021, 1,000+ website projects with the team, the tech/skill list, Porto/Portugal location, real photo, real contact details.
 - No em dashes in body copy. Use periods, commas, or colons instead. This was flagged as reading as AI-generated, so keep sentences short and plainly punctuated.
 - Placeholder links (`#`) only for pages/profiles that don't exist yet or whose real URL hasn't been supplied. Replace with real URLs as soon as you have them; don't leave `#` live for long. As of the go-live pass there are **no `#` placeholder links left**: `/work/` is built, LinkedIn is real, Instagram/Facebook were removed pending real URLs.
 
